@@ -1,0 +1,50 @@
+{
+ "isotropo_d2": {
+  "mutual": 0.6677,
+  "nobody": 0.25015,
+  "p99": 2,
+  "max": 2
+ },
+ "clusters_d2": {
+  "mutual": 0.6613,
+  "nobody": 0.25165,
+  "p99": 2,
+  "max": 2
+ },
+ "isotropo_d8": {
+  "mutual": 0.5394,
+  "nobody": 0.33735,
+  "p99": 4,
+  "max": 6
+ },
+ "clusters_d8": {
+  "mutual": 0.4478,
+  "nobody": 0.35765,
+  "p99": 4,
+  "max": 7
+ },
+ "isotropo_d32": {
+  "mutual": 0.5057,
+  "nobody": 0.36165,
+  "p99": 4,
+  "max": 6
+ },
+ "clusters_d32": {
+  "mutual": 0.2474,
+  "nobody": 0.5313,
+  "p99": 7,
+  "max": 24
+ },
+ "isotropo_d128": {
+  "mutual": 0.5039,
+  "nobody": 0.3648,
+  "p99": 4,
+  "max": 7
+ },
+ "clusters_d128": {
+  "mutual": 0.1732,
+  "nobody": 0.6327,
+  "p99": 11,
+  "max": 75
+ }
+}

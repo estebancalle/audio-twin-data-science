@@ -1,0 +1,1404 @@
+{
+ "monthly": [
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Kon": "1",
+   "Tid": "2025M12",
+   "value": "13549"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Kon": "1",
+   "Tid": "2026M01",
+   "value": "13357"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Kon": "1",
+   "Tid": "2026M09",
+   "value": "13817"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Kon": "2",
+   "Tid": "2025M12",
+   "value": "13081"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Kon": "2",
+   "Tid": "2026M01",
+   "value": "12385"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Kon": "2",
+   "Tid": "2026M09",
+   "value": "13067"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2025M12",
+   "value": "13685"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2026M01",
+   "value": "13571"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2026M09",
+   "value": "14100"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2025M12",
+   "value": "13367"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2026M01",
+   "value": "13143"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2026M09",
+   "value": "14026"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2025M12",
+   "value": "14992"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2026M01",
+   "value": "13731"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2026M09",
+   "value": "14344"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2025M12",
+   "value": "14402"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2026M01",
+   "value": "13464"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2026M09",
+   "value": "14350"
+  },
+  {
+   "Region": "01",
+   "Alder": "26",
+   "Kon": "1",
+   "Tid": "2025M12",
+   "value": "16451"
+  },
+  {
+   "Region": "01",
+   "Alder": "26",
+   "Kon": "1",
+   "Tid": "2026M01",
+   "value": "15065"
+  },
+  {
+   "Region": "01",
+   "Alder": "26",
+   "Kon": "1",
+   "Tid": "2026M09",
+   "value": "15587"
+  },
+  {
+   "Region": "01",
+   "Alder": "26",
+   "Kon": "2",
+   "Tid": "2025M12",
+   "value": "15048"
+  },
+  {
+   "Region": "01",
+   "Alder": "26",
+   "Kon": "2",
+   "Tid": "2026M01",
+   "value": "14484"
+  },
+  {
+   "Region": "01",
+   "Alder": "26",
+   "Kon": "2",
+   "Tid": "2026M09",
+   "value": "15154"
+  },
+  {
+   "Region": "0180",
+   "Alder": "23",
+   "Kon": "1",
+   "Tid": "2025M12",
+   "value": "5688"
+  },
+  {
+   "Region": "0180",
+   "Alder": "23",
+   "Kon": "1",
+   "Tid": "2026M01",
+   "value": "5316"
+  },
+  {
+   "Region": "0180",
+   "Alder": "23",
+   "Kon": "1",
+   "Tid": "2026M09",
+   "value": "5651"
+  },
+  {
+   "Region": "0180",
+   "Alder": "23",
+   "Kon": "2",
+   "Tid": "2025M12",
+   "value": "5910"
+  },
+  {
+   "Region": "0180",
+   "Alder": "23",
+   "Kon": "2",
+   "Tid": "2026M01",
+   "value": "5230"
+  },
+  {
+   "Region": "0180",
+   "Alder": "23",
+   "Kon": "2",
+   "Tid": "2026M09",
+   "value": "5708"
+  },
+  {
+   "Region": "0180",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2025M12",
+   "value": "5974"
+  },
+  {
+   "Region": "0180",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2026M01",
+   "value": "5731"
+  },
+  {
+   "Region": "0180",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2026M09",
+   "value": "6099"
+  },
+  {
+   "Region": "0180",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2025M12",
+   "value": "6161"
+  },
+  {
+   "Region": "0180",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2026M01",
+   "value": "5969"
+  },
+  {
+   "Region": "0180",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2026M09",
+   "value": "6499"
+  },
+  {
+   "Region": "0180",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2025M12",
+   "value": "6684"
+  },
+  {
+   "Region": "0180",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2026M01",
+   "value": "6005"
+  },
+  {
+   "Region": "0180",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2026M09",
+   "value": "6450"
+  },
+  {
+   "Region": "0180",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2025M12",
+   "value": "7092"
+  },
+  {
+   "Region": "0180",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2026M01",
+   "value": "6226"
+  },
+  {
+   "Region": "0180",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2026M09",
+   "value": "6814"
+  },
+  {
+   "Region": "0180",
+   "Alder": "26",
+   "Kon": "1",
+   "Tid": "2025M12",
+   "value": "7502"
+  },
+  {
+   "Region": "0180",
+   "Alder": "26",
+   "Kon": "1",
+   "Tid": "2026M01",
+   "value": "6695"
+  },
+  {
+   "Region": "0180",
+   "Alder": "26",
+   "Kon": "1",
+   "Tid": "2026M09",
+   "value": "7117"
+  },
+  {
+   "Region": "0180",
+   "Alder": "26",
+   "Kon": "2",
+   "Tid": "2025M12",
+   "value": "7578"
+  },
+  {
+   "Region": "0180",
+   "Alder": "26",
+   "Kon": "2",
+   "Tid": "2026M01",
+   "value": "7149"
+  },
+  {
+   "Region": "0180",
+   "Alder": "26",
+   "Kon": "2",
+   "Tid": "2026M09",
+   "value": "7560"
+  },
+  {
+   "Region": "03",
+   "Alder": "23",
+   "Kon": "1",
+   "Tid": "2025M12",
+   "value": "3293"
+  },
+  {
+   "Region": "03",
+   "Alder": "23",
+   "Kon": "1",
+   "Tid": "2026M01",
+   "value": "3195"
+  },
+  {
+   "Region": "03",
+   "Alder": "23",
+   "Kon": "1",
+   "Tid": "2026M09",
+   "value": "3263"
+  },
+  {
+   "Region": "03",
+   "Alder": "23",
+   "Kon": "2",
+   "Tid": "2025M12",
+   "value": "3880"
+  },
+  {
+   "Region": "03",
+   "Alder": "23",
+   "Kon": "2",
+   "Tid": "2026M01",
+   "value": "3959"
+  },
+  {
+   "Region": "03",
+   "Alder": "23",
+   "Kon": "2",
+   "Tid": "2026M09",
+   "value": "3927"
+  },
+  {
+   "Region": "03",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2025M12",
+   "value": "3098"
+  },
+  {
+   "Region": "03",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2026M01",
+   "value": "3295"
+  },
+  {
+   "Region": "03",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2026M09",
+   "value": "3275"
+  },
+  {
+   "Region": "03",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2025M12",
+   "value": "3434"
+  },
+  {
+   "Region": "03",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2026M01",
+   "value": "3873"
+  },
+  {
+   "Region": "03",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2026M09",
+   "value": "3699"
+  },
+  {
+   "Region": "03",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2025M12",
+   "value": "3143"
+  },
+  {
+   "Region": "03",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2026M01",
+   "value": "3096"
+  },
+  {
+   "Region": "03",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2026M09",
+   "value": "2983"
+  },
+  {
+   "Region": "03",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2025M12",
+   "value": "3064"
+  },
+  {
+   "Region": "03",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2026M01",
+   "value": "3404"
+  },
+  {
+   "Region": "03",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2026M09",
+   "value": "3165"
+  },
+  {
+   "Region": "03",
+   "Alder": "26",
+   "Kon": "1",
+   "Tid": "2025M12",
+   "value": "3063"
+  },
+  {
+   "Region": "03",
+   "Alder": "26",
+   "Kon": "1",
+   "Tid": "2026M01",
+   "value": "3104"
+  },
+  {
+   "Region": "03",
+   "Alder": "26",
+   "Kon": "1",
+   "Tid": "2026M09",
+   "value": "2984"
+  },
+  {
+   "Region": "03",
+   "Alder": "26",
+   "Kon": "2",
+   "Tid": "2025M12",
+   "value": "2836"
+  },
+  {
+   "Region": "03",
+   "Alder": "26",
+   "Kon": "2",
+   "Tid": "2026M01",
+   "value": "3025"
+  },
+  {
+   "Region": "03",
+   "Alder": "26",
+   "Kon": "2",
+   "Tid": "2026M09",
+   "value": "2859"
+  }
+ ],
+ "yearend_2025": [
+  {
+   "Region": "01",
+   "Civilstand": "OG",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2025",
+   "value": "13391"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "OG",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2025",
+   "value": "12446"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "OG",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2025",
+   "value": "14470"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "OG",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2025",
+   "value": "13156"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "G",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2025",
+   "value": "282"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "G",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2025",
+   "value": "874"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "G",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2025",
+   "value": "501"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "G",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2025",
+   "value": "1174"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "\u00c4NKL",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2025",
+   "value": "0"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "\u00c4NKL",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2025",
+   "value": "0"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "\u00c4NKL",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2025",
+   "value": "0"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "\u00c4NKL",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2025",
+   "value": "0"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "SK",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2025",
+   "value": "11"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "SK",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2025",
+   "value": "49"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "SK",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2025",
+   "value": "26"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "SK",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2025",
+   "value": "73"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "SC",
+   "Alder": "24",
+   "Kon": "1",
+   "Tid": "2025",
+   "value": "13685"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "SC",
+   "Alder": "24",
+   "Kon": "2",
+   "Tid": "2025",
+   "value": "13367"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "SC",
+   "Alder": "25",
+   "Kon": "1",
+   "Tid": "2025",
+   "value": "14992"
+  },
+  {
+   "Region": "01",
+   "Civilstand": "SC",
+   "Alder": "25",
+   "Kon": "2",
+   "Tid": "2025",
+   "value": "14402"
+  }
+ ],
+ "foreign_2025": [
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Kon": "1",
+   "Fodelseregion": "09",
+   "Tid": "2025",
+   "value": "9661"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Kon": "1",
+   "Fodelseregion": "11",
+   "Tid": "2025",
+   "value": "4024"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Kon": "2",
+   "Fodelseregion": "09",
+   "Tid": "2025",
+   "value": "9539"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Kon": "2",
+   "Fodelseregion": "11",
+   "Tid": "2025",
+   "value": "3828"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Kon": "1",
+   "Fodelseregion": "09",
+   "Tid": "2025",
+   "value": "10074"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Kon": "1",
+   "Fodelseregion": "11",
+   "Tid": "2025",
+   "value": "4920"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Kon": "2",
+   "Fodelseregion": "09",
+   "Tid": "2025",
+   "value": "10047"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Kon": "2",
+   "Fodelseregion": "11",
+   "Tid": "2025",
+   "value": "4359"
+  }
+ ],
+ "births": [
+  {
+   "Manad": "01",
+   "Tid": "2000",
+   "value": "7306"
+  },
+  {
+   "Manad": "01",
+   "Tid": "2001",
+   "value": "7677"
+  },
+  {
+   "Manad": "01",
+   "Tid": "2002",
+   "value": "7807"
+  },
+  {
+   "Manad": "02",
+   "Tid": "2000",
+   "value": "7441"
+  },
+  {
+   "Manad": "02",
+   "Tid": "2001",
+   "value": "7288"
+  },
+  {
+   "Manad": "02",
+   "Tid": "2002",
+   "value": "7483"
+  },
+  {
+   "Manad": "03",
+   "Tid": "2000",
+   "value": "8001"
+  },
+  {
+   "Manad": "03",
+   "Tid": "2001",
+   "value": "8237"
+  },
+  {
+   "Manad": "03",
+   "Tid": "2002",
+   "value": "8448"
+  },
+  {
+   "Manad": "04",
+   "Tid": "2000",
+   "value": "7931"
+  },
+  {
+   "Manad": "04",
+   "Tid": "2001",
+   "value": "8217"
+  },
+  {
+   "Manad": "04",
+   "Tid": "2002",
+   "value": "8799"
+  },
+  {
+   "Manad": "05",
+   "Tid": "2000",
+   "value": "8186"
+  },
+  {
+   "Manad": "05",
+   "Tid": "2001",
+   "value": "8437"
+  },
+  {
+   "Manad": "05",
+   "Tid": "2002",
+   "value": "8745"
+  },
+  {
+   "Manad": "06",
+   "Tid": "2000",
+   "value": "7815"
+  },
+  {
+   "Manad": "06",
+   "Tid": "2001",
+   "value": "7765"
+  },
+  {
+   "Manad": "06",
+   "Tid": "2002",
+   "value": "8088"
+  },
+  {
+   "Manad": "07",
+   "Tid": "2000",
+   "value": "8000"
+  },
+  {
+   "Manad": "07",
+   "Tid": "2001",
+   "value": "8103"
+  },
+  {
+   "Manad": "07",
+   "Tid": "2002",
+   "value": "8317"
+  },
+  {
+   "Manad": "08",
+   "Tid": "2000",
+   "value": "7768"
+  },
+  {
+   "Manad": "08",
+   "Tid": "2001",
+   "value": "7928"
+  },
+  {
+   "Manad": "08",
+   "Tid": "2002",
+   "value": "8274"
+  },
+  {
+   "Manad": "09",
+   "Tid": "2000",
+   "value": "7490"
+  },
+  {
+   "Manad": "09",
+   "Tid": "2001",
+   "value": "7526"
+  },
+  {
+   "Manad": "09",
+   "Tid": "2002",
+   "value": "8038"
+  },
+  {
+   "Manad": "10",
+   "Tid": "2000",
+   "value": "7267"
+  },
+  {
+   "Manad": "10",
+   "Tid": "2001",
+   "value": "7427"
+  },
+  {
+   "Manad": "10",
+   "Tid": "2002",
+   "value": "8058"
+  },
+  {
+   "Manad": "11",
+   "Tid": "2000",
+   "value": "6770"
+  },
+  {
+   "Manad": "11",
+   "Tid": "2001",
+   "value": "6497"
+  },
+  {
+   "Manad": "11",
+   "Tid": "2002",
+   "value": "6898"
+  },
+  {
+   "Manad": "12",
+   "Tid": "2000",
+   "value": "6466"
+  },
+  {
+   "Manad": "12",
+   "Tid": "2001",
+   "value": "6364"
+  },
+  {
+   "Manad": "12",
+   "Tid": "2002",
+   "value": "6860"
+  }
+ ],
+ "hist_sep_dec": [
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2012M09",
+   "value": "27755"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2012M12",
+   "value": "28068"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2013M09",
+   "value": "29138"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2013M12",
+   "value": "29424"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2014M09",
+   "value": "28912"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2014M12",
+   "value": "29164"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2015M09",
+   "value": "29236"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2015M12",
+   "value": "29495"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2016M09",
+   "value": "28676"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2016M12",
+   "value": "29000"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2017M09",
+   "value": "28650"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2017M12",
+   "value": "28938"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2018M09",
+   "value": "27053"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2018M12",
+   "value": "27339"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2019M09",
+   "value": "25661"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2019M12",
+   "value": "25847"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2020M09",
+   "value": "24624"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2020M12",
+   "value": "24872"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2021M09",
+   "value": "24766"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2021M12",
+   "value": "25059"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2022M09",
+   "value": "25934"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2022M12",
+   "value": "26231"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2023M09",
+   "value": "25544"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2023M12",
+   "value": "25670"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2024M09",
+   "value": "25210"
+  },
+  {
+   "Region": "01",
+   "Alder": "23",
+   "Tid": "2024M12",
+   "value": "25478"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2012M09",
+   "value": "28659"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2012M12",
+   "value": "29129"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2013M09",
+   "value": "29557"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2013M12",
+   "value": "29978"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2014M09",
+   "value": "31014"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2014M12",
+   "value": "31439"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2015M09",
+   "value": "30648"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2015M12",
+   "value": "31076"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2016M09",
+   "value": "31010"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2016M12",
+   "value": "31428"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2017M09",
+   "value": "30536"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2017M12",
+   "value": "30978"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2018M09",
+   "value": "30442"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2018M12",
+   "value": "30832"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2019M09",
+   "value": "28793"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2019M12",
+   "value": "29107"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2020M09",
+   "value": "27013"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2020M12",
+   "value": "27327"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2021M09",
+   "value": "26236"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2021M12",
+   "value": "26621"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2022M09",
+   "value": "26548"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2022M12",
+   "value": "26891"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2023M09",
+   "value": "27618"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2023M12",
+   "value": "27906"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2024M09",
+   "value": "27175"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Tid": "2024M12",
+   "value": "27435"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2012M09",
+   "value": "29105"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2012M12",
+   "value": "29613"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2013M09",
+   "value": "30762"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2013M12",
+   "value": "31199"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2014M09",
+   "value": "31701"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2014M12",
+   "value": "32097"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2015M09",
+   "value": "33209"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2015M12",
+   "value": "33622"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2016M09",
+   "value": "32896"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2016M12",
+   "value": "33390"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2017M09",
+   "value": "33170"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2017M12",
+   "value": "33690"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2018M09",
+   "value": "32725"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2018M12",
+   "value": "33045"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2019M09",
+   "value": "32514"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2019M12",
+   "value": "32932"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2020M09",
+   "value": "30416"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2020M12",
+   "value": "30779"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2021M09",
+   "value": "28999"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2021M12",
+   "value": "29416"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2022M09",
+   "value": "28307"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2022M12",
+   "value": "28696"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2023M09",
+   "value": "28517"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2023M12",
+   "value": "28720"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2024M09",
+   "value": "29520"
+  },
+  {
+   "Region": "01",
+   "Alder": "25",
+   "Tid": "2024M12",
+   "value": "29824"
+  }
+ ],
+ "cur_sep_dec": [
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Kon": "TotSa",
+   "Tid": "2025M09",
+   "value": "26859"
+  },
+  {
+   "Region": "01",
+   "Alder": "24",
+   "Kon": "TotSa",
+   "Tid": "2025M12",
+   "value": "27054"
+  }
+ ]
+}
